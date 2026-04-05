@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<title>Консультация</title>
+<link rel="stylesheet" href="style.css">
+</head>x
+<body>
+
+<div class="container">
+  <h1>ВЫБЕРИТЕ НУЖНЫЙ ВАРИАНТ</h1>
+
+  <input type="text" id="name" placeholder="Ваше имя">
+  <input type="tel" id="phone" placeholder="Ваш телефон">
+
+  <select id="service">
+    <option>Бесплатная консультация по ипотеке</option>
+    <option>Продажа/Покупка недвижимости</option>
+    <option>Аренда недвижимости</option>
+    <option>Оценка недвижимости</option>
+    <option>Услуги адвоката</option>
+  </select>
+
+  <button onclick="sendData()">Отправить</button>
+
+  <a class="whatsapp" href="https://wa.me/972586558942" target="_blank">
+    Написать в WhatsApp
+  </a>
+
+  <p id="msg"></p>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
